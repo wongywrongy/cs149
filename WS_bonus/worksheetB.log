@@ -1,0 +1,16 @@
+ 1052  git clone git://g.csail.mit.edu/xv6-labs-2023
+ 1055  brew tap riscv-software-src/riscv\n
+ 1056  brew install riscv-tools\n
+ 1057  brew install qemu
+ 1060  cd cs149
+ 1062  make qemu
+ 1063* pkill qemu
+ 1064  ./grade-lab-util sleep
+ 1065  history > worksheetB.log
+ 1066  cp user/sleep.c ~/cs149/WS_bonus/
+ 1067  cp worksheetB.log ~/cs149/WS_bonus/\n
+ 1068  cd ~/cs149
+ 1069  cd ..
+ 1071  git add WS_bonus/
+ 1072  cd xv6-labs-2023
+ 1073  cp worksheetB.log ~/cs149/WS_bonus/
