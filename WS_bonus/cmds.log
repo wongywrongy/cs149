@@ -1,0 +1,16 @@
+ 1018  pipx install .
+ 1019  myteam doctor
+ 1020  myteam
+ 1021  myteam start
+ 1024  cd cp-sat-scheduling-engine
+ 1025  claude
+ 1030  history > cmds.log
+ 1031  git add cmds.log
+ 1032  cd ..
+ 1033  mkdir cs149
+ 1034  cd cs149
+ 1035  git init
+ 1036  git remote add origin https://github.com/wongywrongy/cs149.git
+ 1037  mkdir WS_bonus
+ 1038  cd WS_bonus
+ 1039  wget -O out.pdf https://tinyurl.com/yy94jltt
